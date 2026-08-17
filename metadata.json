@@ -1,0 +1,6 @@
+{
+  "name": "CivicSetu Nagpur",
+  "description": "Civic complaint and grievance resolution app for Nagpur Municipal Corporation with AI human voice assistant, multilingual support in Hindi, Marathi, and English, interactive city map, and corporation complaint categories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
